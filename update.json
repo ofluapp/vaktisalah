@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "version": "2.0",
-  "apk_url": "https://raw.githubusercontent.com/ofluapp/vaktisalah/main/Vaktisalah%202.0.apk",
-  "notes": "• Sabah, Öğle ve Akşam kerahat vakti uyarıları sayaç kutusundan bağımsız alt şerit olarak eklendi.\n• Vakit girdiğinde sayacı gizlemeden yanında açılan 15 saniyelik bildirim etiketi eklendi.\n• Cuma, Kandil ve Bayram tebrik mesajlarının saat aralıkları düzenlendi.\n• TV uyku modundan çıktığında widget'ları otomatik uyandıran bekçi sistemi iyileştirildi.\n• Güncelleme Merkezi ekran tasarımı yenilendi.",
-  "duyuru": "Sayın Kullanıcılarımız;\nKerahat vakti uyarıları, vakit giriş bildirimleri ve özel gün mesajları güncellenmiştir. Yeni 2.0 sürümünü indirip kurabilirsiniz."
+  "versionCode": 9,
+  "version": "2.1",
+  "apk_url": "https://raw.githubusercontent.com/ofluapp/vaktisalah/main/Vaktisalah%202.1.apk",
+  "notes": "• Namaz vakti yaklaşırken sayaç kırmızı renkte yumuşakça belirip saydamlaşıyor.\n• Vakit girdi bildirimi ekranın alt ortasında tek satırda gösteriliyor. Yazı boyutunu ve gösterim süresini ayarlayabilirsiniz.\n• Güneş doğarken vakit girdi bildirimi gösterilmiyor.\n• Alarm ayarlarınızı test düğmesiyle ekranda görebilirsiniz.\n• Bilgi kutuları için çakışan konumlar seçildiğinde uyarı gösteriliyor.\n• Eksik vakit verilerinin kayıtlı verilerin üzerine yazılması önlendi.\n• Yıllık vakit listesi ve arka plan işlemleri daha az kaynak kullanacak şekilde düzenlendi.",
+  "duyuru": "VaktiSalah TV 2.1 hazır. Yeni görsel uyarıları ve alarmlarınızı ayarlar ekranındaki test düğmeleriyle deneyebilirsiniz. Hayırlı vakitler dileriz."
 }
